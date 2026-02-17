@@ -129,4 +129,4 @@ Each visualization is accompanied by concise business insights.
 
 1. Clone the repository  
    ```bash
-   git clone https://github.com/yourusername/ecommerce-business-analysis.git
+   git clone https://github.com/Zaidkhan88/E-Commerce-Business-Performance-Analysis.git
